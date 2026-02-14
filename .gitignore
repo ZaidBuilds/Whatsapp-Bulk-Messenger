@@ -1,0 +1,6 @@
+whatsapp_session/
+uploads/
+media/
+logs/
+__pycache__/
+*.pyc

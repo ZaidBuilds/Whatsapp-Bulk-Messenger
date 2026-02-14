@@ -1,0 +1,9 @@
+{
+    "licensed_to": "Demo Business",
+    "license_key": "DEMO-KEY-1234",
+    "min_delay": 6,
+    "max_delay": 15,
+    "batch_size": 50,
+    "batch_delay": 5,
+    "chrome_data_dir": "whatsapp_session"
+}
