@@ -1,34 +1,28 @@
-# WhatsApp Bulk Sender PRO
+# 💬 WhatsApp Bot V2
+Flask-based automated WhatsApp outreach and auto-responder bot integrating local SQLite logging.
 
-## 🚀 Quick Start
-1. **Install Python 3.x**: Ensure Python is installed on your system.
-2. **Setup**: Double-click `setup.py` or run `python setup.py` to create folders and install dependencies.
-3. **Run**: Double-click `run.bat` (Windows) or run `python app.py`.
-4. **Access UI**: Open `http://localhost:5000` in your browser.
+Status: 75% complete — PACKAGE
 
-## ✨ Features
-- **Bulk Messaging**: Send personalized messages to unlimited contacts.
-- **Media Support**: Attach Images, Videos, PDFs, and Documents.
-- **Templating**: Save and load message templates with variables like `{name}` and `{order_id}`.
-- **Safety First**: Configurable random delays and batching to mimic human behavior and prevent bans.
-- **Detailed Reports**: Track sent, failed, and pending messages with exportable logs.
-- **Resume Capability**: Pause and resume campaigns at any time.
+## 🚀 Features
+*   **Auto-Responder Loop**: Automatically reply to messages based on matching keywords.
+*   **Local SQLite Caching**: Log and index messaging history.
+*   **Outreach Queue**: Handle multi-recipient message deliveries.
 
-## 🛠 Project Structure
-- `app.py`: Main Flask application handling backend logic and Selenium automation.
-- `templates/index.html`: Modern, responsive frontend UI.
-- `static/js/main.js`: Frontend application logic (Vue.js).
-- `whatsapp_session/`: Stores browser session data (QR code login persistence).
-- `uploads/`: Temporary storage for uploaded contact CSVs.
-- `logs/`: Usage logs and exportable reports.
-- `config.json`: Application default settings.
+## 🛠️ Tech Stack
+*   **Language**: Python 3.10+
+*   **Framework**: Flask
+*   **Database**: SQLite
+*   **Automation**: Selenium
 
-## ⚠️ Important Notes
-- **WhatsApp Web**: This tool automates WhatsApp Web. You must scan the QR code once.
-- **Browser**: Google Chrome must be installed.
-- **Responsibility**: Use responsibly. Do not spam. We are not responsible for banned accounts.
+## 🔮 What's Left to Ship
+We need to connect the API endpoints to the official Meta/WhatsApp Cloud API dashboard and configure permanent access tokens. This will replace the current web-scraping-based Selenium message dispatching loops.
 
-## 📞 Support
-For support or customization, please contact the developer at:
-- **Email**: your@email.com
-- **WhatsApp**: +91 98765 43210
+## 📦 How to Run Locally
+1.  Install packages:
+    ```bash
+    pip install -r requirements.txt
+    ```
+2.  Launch Flask server:
+    ```bash
+    python app.py
+    ```
